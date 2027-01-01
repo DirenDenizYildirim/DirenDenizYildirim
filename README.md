@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/0-cover.svg" alt="Diren Deniz Yildirim" width="100%">
+<a href="https://direndenizyildirim.github.io/"><img src="assets/0-cover.svg" alt="Diren Deniz Yildirim. Open the book" width="100%"></a>
 </p>
 
 <p align="center">
